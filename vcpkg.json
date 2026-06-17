@@ -1,0 +1,14 @@
+{
+  "name": "passwordmanager",
+  "version-string": "0.1.0",
+  "description": "Qt6 + PostgreSQL desktop password manager.",
+  "dependencies": [
+    {
+      "name": "qtbase",
+      "default-features": false,
+      "features": ["widgets"]
+    },
+    "libpqxx",
+    "libpq"
+  ]
+}
